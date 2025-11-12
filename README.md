@@ -1,6 +1,6 @@
 # Telegram Username Checker
 
-![image](https://raw.githubusercontent.com/alexrony21/Telegram-Username-Checker/refs/heads/main/Telegram_Username_Checker.png)
+![image](https://raw.githubusercontent.com/thepythoncode97/Telegram-Username-Checker/refs/heads/main/Telegram_Username_Checker.png)
 
 ## Features
 
